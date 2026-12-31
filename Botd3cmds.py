@@ -5,7 +5,7 @@ import os
 import random
 import string
 
-MAIN_TOKEN = os.getenv('TOKEN') or 'ضع_توكن_البوت_الأساسي_هنا'
+MAIN_TOKEN = os.getenv('TOKEN') or 'MTU4Nzg0Mzk2NjY0NzQwNjYyNA.GzWZUI.kg-muXZorVx60HNS9_IFo3T_yvNMzVo07QxVymA'
 
 intents = discord.Intents.all()
 bot = commands.Bot(command_prefix='!', intents=intents, help_command=None)
